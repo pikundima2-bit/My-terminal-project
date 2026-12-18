@@ -1,0 +1,467 @@
+.backround {
+    background-color: rgb(17, 17, 32);
+}
+
+.logo-backround {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(17, 17, 40);
+    width: 1500px;
+    height: 65px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(17, 17, 40);
+    height: 100%;
+    width: 15%;
+}
+
+.head-logo {
+    font-family: "Saira", sans-serif;
+    color: white;
+}
+
+.logo-span {
+    color: rgb(151, 32, 32);
+}
+
+a {
+    text-decoration: none;
+    color: gray;
+    font-family: "Roboto", sans-serif;
+}
+
+a:hover {
+    color: white;
+    transition: 0.5s ease;
+}
+
+.navigation {
+    position: sticky;
+    top: 0; 
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: rgb(17, 17, 40);
+    width: 70%;
+    height: 100%;
+    font-size: 20px;
+}
+
+.hero-logo-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 70px;
+    color: white;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.hero-logo-1 span {
+    padding: 20px;
+    color: rgb(151, 32, 32);
+}
+
+.hero-logo-2 {
+    position: relative;
+    bottom: 60px;
+    right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 70px;
+    color: white;
+    font-family: "Archivo Black", sans-serif;;
+}
+
+.logo-info {
+    position: relative;
+    bottom: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: gray;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.card-style {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(17, 17, 32);
+    width: 100%;
+    height: 400px;
+}
+
+.card {
+    border: 4px solid rgb(19, 29, 56);
+    background-color: rgb(33, 35, 56);
+    width: 250px;
+    height: 450px;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.6s;
+}
+
+.card:hover {
+    transform: scale(1.10);
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 450px;
+    background: rgba(161, 3, 43, 0.5);
+    opacity: 0;
+    transition: 0.4s ease;
+    pointer-events: none;
+}
+
+.card:hover::before{
+    opacity: 1;
+}
+
+.card:hover .detal-button {
+    opacity: 1;
+}
+
+.card-img {
+    width: 250px;
+    height: 330px;
+
+}
+
+.card-text-filters {
+    position: relative;
+    bottom: -15px;
+    left: 20px;
+    font-family: "BBH Bogle", sans-serif;
+    color: rgb(255, 0, 0);
+    font-size: 14px;
+}
+
+.text-backround {
+    background-color: rgb(33, 35, 56);
+    position: relative;
+    bottom:100px;
+    width: 100%;
+    height: 150px;
+    z-index: 10;
+}
+
+.card-text-name {
+    color: white;
+    position: relative;
+    left: 20px;
+    font-size: 20px;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.card-text-year {
+    position: relative;
+    left: 20px;
+    bottom: 10px;
+    color: gray;
+    font-family: "BBH Bogle", sans-serif;
+    
+}
+
+.card-po-1 {
+    position: relative;
+    bottom: -100px;
+}
+
+.card-po-2 {
+    position: relative;
+    bottom: -200px;
+}
+
+.card-po-3 {
+    position: relative;
+    bottom: -300px;
+}
+
+.detal-button {
+    position: relative;
+    bottom: 320px;
+    left: 50px;
+    border: none;
+    border-radius: 20px;
+    font-size: 20px;
+    width: 150px;
+    height: 35px;
+    background-color: white;
+    color: pink;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.detal-button:hover {
+    opacity: 1;
+}
+
+.card-filters-1 {
+    border: 4px solid rgb(19, 29, 56);
+    background-color: rgb(26, 26, 69);
+    width: 94%;
+    height: 60px;
+    margin: 40px 40px;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-filters-2 {
+    border: 4px solid rgb(19, 29, 56);
+    background-color: rgb(26, 26, 69);
+    width: 94%;
+    height: 60px;
+    margin: 40px 40px;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    bottom: -100px;
+}
+
+.card-filters-3 {
+    border: 4px solid rgb(19, 29, 56);
+    background-color: rgb(26, 26, 69);
+    width: 94%;
+    height: 60px;
+    margin: 40px 40px;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    bottom: -200px;
+}
+
+.card-filters-4 {
+    border: 4px solid rgb(19, 29, 56);
+    background-color: rgb(26, 26, 69);
+    width: 94%;
+    height: 60px;
+    margin: 40px 40px;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    bottom: -300px;
+}
+
+.card-filters-text {
+    color: white;
+    font-size: 30px;
+    font-family: "Roboto", sans-serif;
+}
+
+.c-f-text-background {
+    background-color: rgb(26, 26, 69);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 55px;
+    margin: 0 0;
+    position: relative;
+    
+    border: 4px solid rgb(19, 29, 56);
+}
+
+.button-more-style {
+    position: relative;
+    bottom: -11.50px;
+    right: 20px;
+    width: 150px;
+    height: 40px;
+    color: white;
+    border: 3px solid rgb(33, 35, 56);
+    border-radius: 10px;
+}
+
+.button-more-style:hover {
+    background-color: rgb(175, 44, 87)
+}
+
+.card-po-1 {
+    position: relative;
+    bottom: -100px;
+}
+
+.card-po-2 {
+    position: relative;
+    bottom: -200px;
+}
+
+.card-po-3 {
+    position: relative;
+    bottom: -300px;
+}
+
+.card-po-4 {
+    position: relative;
+    bottom: -400px;
+}
+
+.card-po-5 {
+    position: relative;
+    bottom: -500px;
+}
+
+.card-po-6 {
+    position: relative;
+    bottom: -600px;
+}
+
+.card-po-7 {
+    position: relative;
+    bottom: -700px;
+}
+
+.rating-backround {
+    background-color: black;
+    opacity: 0.8;
+    width: 50px;
+    height: 25px;
+    position: relative;
+    bottom: 350px;
+    left: 200px;
+    border-radius: 7px;
+}
+
+.stars-rating {
+    color: yellow;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.top-backround {
+    background-color: black;
+    opacity: 0.8;
+    width: 60px;
+    height: 25px;
+    position: relative;
+    bottom: 380px;
+    left: 20px;
+    border-radius: 7px;
+}
+
+.top {
+    font-family: "BBH Bogle", sans-serif;
+    color: red;
+    position: relative;
+    bottom: -4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.c-f-text-background {
+    background-color: rgb(26, 26, 69);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 55px;
+    margin: 0 0;
+    position: relative;
+    
+    border: 4px solid rgb(19, 29, 56);
+}
+
+.button-more-style {
+    position: relative;
+    bottom: -11.50px;
+    right: 20px;
+    width: 150px;
+    height: 40px;
+    color: white;
+    border: 3px solid rgb(33, 35, 56);
+    border-radius: 10px;
+}
+
+.button-more-style:hover {
+    background-color: rgb(175, 44, 87)
+}
+
+.f-background {
+    background-color: rgb(23, 23, 41);
+    width: 97%;
+    height: 300px;
+    position: relative;
+    bottom: -400px;
+    display: flex;
+}
+
+.footer-logo-s {
+    position: relative;
+    right: -50px;
+    font-size: 40px;
+    font-family: "Saira", sans-serif;
+    color: white;
+}
+
+.footer-span-s {
+    color: rgb(151, 32, 32);
+}
+
+.footer-text-s {
+    position: relative;
+    left: 50px;
+    bottom: 30px;
+    color: gray;
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+}
+
+.footer-button-s {
+    position: relative;
+    bottom: 30px;
+    right: -50px;
+    width: 200px;
+    height: 40px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.footer-button-s:hover {
+    background-color: rgb(175, 44, 87);
+}
+
+.footer-navigation-text {
+    position: relative;
+    left: 140px;
+    bottom: -30px;
+    color: brown;
+    font-family: "Saira", sans-serif;
+    font-size: 20px;
+}
+
+li {
+    padding: 4px;
+    list-style: none;
+    position: relative;
+    left: 100px;
+    bottom: -20px;
+    font-size: 18px;
+    color: gray;
+    font-family: "Roboto", sans-serif;
+    transition: 0.3s ease;
+}
+
+li:hover {
+    color: white;
+}
